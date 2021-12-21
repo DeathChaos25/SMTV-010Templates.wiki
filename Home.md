@@ -1,0 +1,1 @@
+Welcome to the Shin Megami Tensei 5 research wiki.
